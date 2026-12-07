@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="readme_header.png" alt="Raymond" width="400">
+</div>
+
+
 # Outer-Black-BG-Remover
 
 Un outil en ligne de commande et **Glisser-Déposer (Drag & Drop)** ultra-rapide, 100 % local et gratuit,
