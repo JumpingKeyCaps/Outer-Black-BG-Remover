@@ -44,9 +44,9 @@ pip install numpy Pillow scipy
 
 L'outil est pensé pour s'intégrer sans friction dans un flux de production sous Windows :
 
-1. Assure-toi que les fichiers `detoure.py` et `detoure.bat` sont placés dans le même répertoire.
+1. Assure-toi que les fichiers `detoureur.py` et `detoureur.bat` sont placés dans le même répertoire.
 2. Prends ton image brute sur fond noir (ex. `character_raw.png`).
-3. **Glisse et dépose** le fichier image directement sur l'icône de **`detoure.bat`**.
+3. **Glisse et dépose** le fichier image directement sur l'icône de **`detoureur.bat`**.
 4. L'image détourée est générée instantanément dans le même dossier sous le nom `character_raw_propre.png`.
 
 ### Utilisation en ligne de commande (CLI)
@@ -54,12 +54,12 @@ L'outil est pensé pour s'intégrer sans friction dans un flux de production sou
 Tu peux également l'appeler directement depuis un terminal ou un autre script :
 
 ```bash
-python detoure.py chemin/vers/ton_image.png
+python detoureur.py chemin/vers/ton_image.png
 ```
 
 ## Configuration avancée
 
-Si ton fond noir présente de légers artefacts de compression (ex. bruit JPEG ou dégradé très sombre), tu peux ajuster la variable `tolerance` directement dans `detoure.py` :
+Si ton fond noir présente de légers artefacts de compression (ex. bruit JPEG ou dégradé très sombre), tu peux ajuster la variable `tolerance` directement dans `detoureur.py` :
 
 ```python
 def remove_outer_black_background(image_path, tolerance=15):
@@ -72,8 +72,8 @@ def remove_outer_black_background(image_path, tolerance=15):
 ## Structure du projet
 
 ```text
-├── detoure.py       # Script principal de traitement matriciel (NumPy / SciPy)
-├── detoure.bat      # Lanceur Windows permettant le Drag & Drop
+├── detoureur.py       # Script principal de traitement matriciel (NumPy / SciPy)
+├── detoureur.bat      # Lanceur Windows permettant le Drag & Drop
 └── README.md        # Documentation du projet
 ```
 
