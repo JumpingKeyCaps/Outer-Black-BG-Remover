@@ -5,6 +5,18 @@
 
 # Outer-Black-BG-Remover
 
+[![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](https://numpy.org/)
+[![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)](https://scipy.org/)
+[![Pillow](https://img.shields.io/badge/Pillow-PNG%20RGBA-lightgrey)](#)
+[![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)](#)
+[![Workflow](https://img.shields.io/badge/Workflow-Drag%20%26%20Drop-orange)](#)
+[![Offline](https://img.shields.io/badge/Mode-100%25%20Local-success)](#)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+
+
+
+
 Un outil en ligne de commande et **Glisser-Déposer (Drag & Drop)** ultra-rapide, 100 % local et gratuit,
 conçu pour détourer automatiquement les sprites et assets graphiques générés sur fond noir (idéal pour les pipelines de jeux vidéo 2D, le layering et le parallax).
 
