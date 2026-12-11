@@ -18,7 +18,7 @@
 
 
 Un outil en ligne de commande et **Glisser-Déposer (Drag & Drop)** ultra-rapide, 100 % local et gratuit,
-conçu pour détourer automatiquement les sprites et assets graphiques générés sur fond noir (idéal pour les pipelines de jeux vidéo 2D, le layering et le parallax).
+conçu pour détourer automatiquement les sprites et assets graphiques générés sur fond noir (idéal pour les pipelines de jeux vidéo 2D, de layering et de parallax).
 
 
 ## Pourquoi cet outil ?
@@ -45,7 +45,7 @@ Ce script utilise une approche par **étiquetage des composantes connexes (Conne
 
 ### 1. Installer Python
 
-Assure-toi d'avoir **Python 3.8+** installé sur ta machine.
+Avoir **Python 3.8+** installé sur ta machine.
 
 > *Sous Windows, pense à bien cocher la case **"Add Python to PATH"** lors de l'installation.*
 
